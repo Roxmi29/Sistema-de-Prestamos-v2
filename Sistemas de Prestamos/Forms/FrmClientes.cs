@@ -230,5 +230,15 @@ namespace Sistemas_de_Prestamos.Forms
         {
 
         }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            dataGridView1.Columns.Add("Periodo", "Periodo");
+            dataGridView1.Columns.Add("Cuota", "Cuota");
+            dataGridView1.Columns.Add("Interes", "Interes");
+            dataGridView1.Columns.Add("Capital", "Capital");
+            dataGridView1.Columns.Add("Saldo", "Saldo");
+        }
     }
-}
+    }
+

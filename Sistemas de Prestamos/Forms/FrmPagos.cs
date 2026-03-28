@@ -241,16 +241,14 @@ namespace Sistemas_de_Prestamos.Forms
         {
             if (dataGridView1.CurrentRow != null)
             {
-                // PrestamoID → textBox1
-                textBox1.Text = dataGridView1.CurrentRow.Cells["PrestamoID"].Value.ToString();
-
-                // MontoPagado → textBox2
-                textBox2.Text = dataGridView1.CurrentRow.Cells["MontoPagado"].Value.ToString();
-
-                // Si quieres duplicar la fecha en otro campo (ejemplo textBox4)
-                Fechapagodtp.Text = dataGridView1.CurrentRow.Cells["FechaPago"].Value.ToString();
+                dataGridView1.Columns.Add("Periodo", "Periodo");
+                dataGridView1.Columns.Add("Cuota", "Cuota");
+                dataGridView1.Columns.Add("Interes", "Interes");
+                dataGridView1.Columns.Add("Capital", "Capital");
+                dataGridView1.Columns.Add("Saldo", "Saldo");
             }
         }
+        
 
         private void btneliminar_Click(object sender, EventArgs e)
         {
@@ -309,6 +307,36 @@ namespace Sistemas_de_Prestamos.Forms
             {
                 MessageBox.Show("Error al cargar nombre del cliente: " + ex.Message);
             }
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void estadotxt_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Fechapagodtp_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
         }
     }
     }

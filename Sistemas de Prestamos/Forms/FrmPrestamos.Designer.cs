@@ -66,10 +66,9 @@
             // 
             // button6
             // 
-            this.button6.Location = new System.Drawing.Point(213, 7);
-            this.button6.Margin = new System.Windows.Forms.Padding(4);
+            this.button6.Location = new System.Drawing.Point(160, 6);
             this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(100, 28);
+            this.button6.Size = new System.Drawing.Size(75, 23);
             this.button6.TabIndex = 31;
             this.button6.Text = "Pagos";
             this.button6.UseVisualStyleBackColor = true;
@@ -77,10 +76,9 @@
             // 
             // button5
             // 
-            this.button5.Location = new System.Drawing.Point(119, 7);
-            this.button5.Margin = new System.Windows.Forms.Padding(4);
+            this.button5.Location = new System.Drawing.Point(89, 6);
             this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(100, 28);
+            this.button5.Size = new System.Drawing.Size(75, 23);
             this.button5.TabIndex = 30;
             this.button5.Text = "Prestamos";
             this.button5.UseVisualStyleBackColor = true;
@@ -88,10 +86,9 @@
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(21, 7);
-            this.button4.Margin = new System.Windows.Forms.Padding(4);
+            this.button4.Location = new System.Drawing.Point(16, 6);
             this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(100, 28);
+            this.button4.Size = new System.Drawing.Size(75, 23);
             this.button4.TabIndex = 29;
             this.button4.Text = "Clientes";
             this.button4.UseVisualStyleBackColor = true;
@@ -100,20 +97,18 @@
             // dataGridView1
             // 
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(490, 145);
-            this.dataGridView1.Margin = new System.Windows.Forms.Padding(4);
+            this.dataGridView1.Location = new System.Drawing.Point(368, 118);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
-            this.dataGridView1.Size = new System.Drawing.Size(564, 331);
+            this.dataGridView1.Size = new System.Drawing.Size(423, 269);
             this.dataGridView1.TabIndex = 28;
             this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
             // button3
             // 
-            this.button3.Location = new System.Drawing.Point(226, 8);
-            this.button3.Margin = new System.Windows.Forms.Padding(4);
+            this.button3.Location = new System.Drawing.Point(170, 6);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(100, 28);
+            this.button3.Size = new System.Drawing.Size(75, 23);
             this.button3.TabIndex = 27;
             this.button3.Text = "Limpiar";
             this.button3.UseVisualStyleBackColor = true;
@@ -121,10 +116,9 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(118, 8);
-            this.button2.Margin = new System.Windows.Forms.Padding(4);
+            this.button2.Location = new System.Drawing.Point(88, 6);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(100, 28);
+            this.button2.Size = new System.Drawing.Size(75, 23);
             this.button2.TabIndex = 26;
             this.button2.Text = "Editar";
             this.button2.UseVisualStyleBackColor = true;
@@ -132,10 +126,9 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(10, 8);
-            this.button1.Margin = new System.Windows.Forms.Padding(4);
+            this.button1.Location = new System.Drawing.Point(8, 6);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(100, 28);
+            this.button1.Size = new System.Drawing.Size(75, 23);
             this.button1.TabIndex = 25;
             this.button1.Text = "Registrar";
             this.button1.UseVisualStyleBackColor = true;
@@ -143,165 +136,151 @@
             // 
             // textBox2
             // 
-            this.textBox2.Location = new System.Drawing.Point(182, 199);
-            this.textBox2.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox2.Location = new System.Drawing.Point(136, 162);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(273, 22);
+            this.textBox2.Size = new System.Drawing.Size(206, 20);
             this.textBox2.TabIndex = 22;
             this.textBox2.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(182, 129);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox1.Location = new System.Drawing.Point(136, 105);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(273, 22);
+            this.textBox1.Size = new System.Drawing.Size(206, 20);
             this.textBox1.TabIndex = 21;
+            this.textBox1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // lblFondoDisponible
             // 
             this.lblFondoDisponible.AutoSize = true;
-            this.lblFondoDisponible.Location = new System.Drawing.Point(378, 53);
-            this.lblFondoDisponible.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblFondoDisponible.Location = new System.Drawing.Point(284, 43);
             this.lblFondoDisponible.Name = "lblFondoDisponible";
-            this.lblFondoDisponible.Size = new System.Drawing.Size(252, 16);
+            this.lblFondoDisponible.Size = new System.Drawing.Size(212, 13);
             this.lblFondoDisponible.TabIndex = 20;
             this.lblFondoDisponible.Text = "FONDO DISPONIBLE: RD$ 10,000,000.00";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(31, 314);
-            this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label4.Location = new System.Drawing.Point(23, 255);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(125, 16);
+            this.label4.Size = new System.Drawing.Size(99, 13);
             this.label4.TabIndex = 19;
             this.label4.Text = "Fecha de Prestamo";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(80, 207);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Location = new System.Drawing.Point(60, 168);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(44, 16);
+            this.label2.Size = new System.Drawing.Size(37, 13);
             this.label2.TabIndex = 17;
             this.label2.Text = "Monto";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(76, 135);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Location = new System.Drawing.Point(57, 110);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(61, 16);
+            this.label1.Size = new System.Drawing.Size(50, 13);
             this.label1.TabIndex = 16;
             this.label1.Text = "ClienteID";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(80, 357);
-            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Location = new System.Drawing.Point(60, 290);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(50, 16);
+            this.label6.Size = new System.Drawing.Size(40, 13);
             this.label6.TabIndex = 32;
             this.label6.Text = "Estado";
             // 
             // textBox5
             // 
-            this.textBox5.Location = new System.Drawing.Point(182, 351);
-            this.textBox5.Margin = new System.Windows.Forms.Padding(4);
+            this.textBox5.Location = new System.Drawing.Point(136, 285);
             this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(273, 22);
+            this.textBox5.Size = new System.Drawing.Size(206, 20);
             this.textBox5.TabIndex = 33;
             // 
             // dateTimePicker1
             // 
-            this.dateTimePicker1.Location = new System.Drawing.Point(182, 314);
-            this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(4);
+            this.dateTimePicker1.Location = new System.Drawing.Point(136, 255);
             this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(273, 22);
+            this.dateTimePicker1.Size = new System.Drawing.Size(206, 20);
             this.dateTimePicker1.TabIndex = 34;
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(296, 460);
-            this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label7.Location = new System.Drawing.Point(222, 374);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(48, 16);
+            this.label7.Size = new System.Drawing.Size(38, 13);
             this.label7.TabIndex = 36;
             this.label7.Text = "Meses";
             // 
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(46, 392);
-            this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label8.Location = new System.Drawing.Point(34, 318);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(47, 16);
+            this.label8.Size = new System.Drawing.Size(39, 13);
             this.label8.TabIndex = 37;
             this.label8.Text = "Interes";
             this.label8.Click += new System.EventHandler(this.label8_Click);
             // 
             // interestxt
             // 
-            this.interestxt.Location = new System.Drawing.Point(140, 392);
-            this.interestxt.Margin = new System.Windows.Forms.Padding(4);
+            this.interestxt.Location = new System.Drawing.Point(105, 318);
             this.interestxt.Name = "interestxt";
             this.interestxt.ReadOnly = true;
-            this.interestxt.Size = new System.Drawing.Size(115, 22);
+            this.interestxt.Size = new System.Drawing.Size(87, 20);
             this.interestxt.TabIndex = 38;
             // 
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(4, 425);
-            this.label9.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label9.Location = new System.Drawing.Point(3, 345);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(96, 16);
+            this.label9.Size = new System.Drawing.Size(78, 13);
             this.label9.TabIndex = 39;
             this.label9.Text = "Cuota Mensual";
             // 
             // cuotamtxt
             // 
-            this.cuotamtxt.Location = new System.Drawing.Point(140, 422);
-            this.cuotamtxt.Margin = new System.Windows.Forms.Padding(4);
+            this.cuotamtxt.Location = new System.Drawing.Point(105, 343);
             this.cuotamtxt.Name = "cuotamtxt";
             this.cuotamtxt.ReadOnly = true;
-            this.cuotamtxt.Size = new System.Drawing.Size(115, 22);
+            this.cuotamtxt.Size = new System.Drawing.Size(87, 20);
             this.cuotamtxt.TabIndex = 40;
             // 
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(21, 460);
-            this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label10.Location = new System.Drawing.Point(16, 374);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(78, 16);
+            this.label10.Size = new System.Drawing.Size(64, 13);
             this.label10.TabIndex = 41;
             this.label10.Text = "Monto Total";
             // 
             // totaltxt
             // 
-            this.totaltxt.Location = new System.Drawing.Point(140, 454);
-            this.totaltxt.Margin = new System.Windows.Forms.Padding(4);
+            this.totaltxt.Location = new System.Drawing.Point(105, 369);
             this.totaltxt.Name = "totaltxt";
             this.totaltxt.ReadOnly = true;
-            this.totaltxt.Size = new System.Drawing.Size(115, 22);
+            this.totaltxt.Size = new System.Drawing.Size(87, 20);
             this.totaltxt.TabIndex = 42;
             // 
             // numericUpDown1
             // 
-            this.numericUpDown1.Location = new System.Drawing.Point(397, 460);
+            this.numericUpDown1.Location = new System.Drawing.Point(298, 374);
+            this.numericUpDown1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.numericUpDown1.Minimum = new decimal(new int[] {
             1,
             0,
             0,
             0});
             this.numericUpDown1.Name = "numericUpDown1";
-            this.numericUpDown1.Size = new System.Drawing.Size(58, 22);
+            this.numericUpDown1.Size = new System.Drawing.Size(44, 20);
             this.numericUpDown1.TabIndex = 43;
             this.numericUpDown1.Value = new decimal(new int[] {
             1,
@@ -313,66 +292,59 @@
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(378, 398);
-            this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label11.Location = new System.Drawing.Point(284, 323);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(38, 16);
+            this.label11.Size = new System.Drawing.Size(31, 13);
             this.label11.TabIndex = 44;
             this.label11.Text = "Mora";
             // 
             // moratxt
             // 
-            this.moratxt.Location = new System.Drawing.Point(340, 425);
-            this.moratxt.Margin = new System.Windows.Forms.Padding(4);
+            this.moratxt.Location = new System.Drawing.Point(255, 345);
             this.moratxt.Name = "moratxt";
             this.moratxt.ReadOnly = true;
-            this.moratxt.Size = new System.Drawing.Size(115, 22);
+            this.moratxt.Size = new System.Drawing.Size(87, 20);
             this.moratxt.TabIndex = 45;
             // 
             // garantiatxt
             // 
-            this.garantiatxt.Location = new System.Drawing.Point(182, 229);
-            this.garantiatxt.Margin = new System.Windows.Forms.Padding(4);
+            this.garantiatxt.Location = new System.Drawing.Point(136, 186);
             this.garantiatxt.Name = "garantiatxt";
             this.garantiatxt.ReadOnly = true;
-            this.garantiatxt.Size = new System.Drawing.Size(273, 22);
+            this.garantiatxt.Size = new System.Drawing.Size(206, 20);
             this.garantiatxt.TabIndex = 47;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(70, 235);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label3.Location = new System.Drawing.Point(52, 191);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(58, 16);
+            this.label3.Size = new System.Drawing.Size(47, 13);
             this.label3.TabIndex = 46;
             this.label3.Text = "Garantia";
             // 
             // sueldotxt
             // 
-            this.sueldotxt.Location = new System.Drawing.Point(182, 268);
-            this.sueldotxt.Margin = new System.Windows.Forms.Padding(4);
+            this.sueldotxt.Location = new System.Drawing.Point(136, 218);
             this.sueldotxt.Name = "sueldotxt";
             this.sueldotxt.ReadOnly = true;
-            this.sueldotxt.Size = new System.Drawing.Size(273, 22);
+            this.sueldotxt.Size = new System.Drawing.Size(206, 20);
             this.sueldotxt.TabIndex = 49;
             // 
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(76, 274);
-            this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label12.Location = new System.Drawing.Point(57, 223);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(48, 16);
+            this.label12.Size = new System.Drawing.Size(38, 13);
             this.label12.TabIndex = 48;
             this.label12.Text = "sueldo";
             // 
             // btnborrar
             // 
-            this.btnborrar.Location = new System.Drawing.Point(954, 8);
-            this.btnborrar.Margin = new System.Windows.Forms.Padding(4);
+            this.btnborrar.Location = new System.Drawing.Point(716, 6);
             this.btnborrar.Name = "btnborrar";
-            this.btnborrar.Size = new System.Drawing.Size(100, 28);
+            this.btnborrar.Size = new System.Drawing.Size(75, 23);
             this.btnborrar.TabIndex = 50;
             this.btnborrar.Text = "Eliminar";
             this.btnborrar.UseVisualStyleBackColor = true;
@@ -380,20 +352,18 @@
             // 
             // NombreClientetxt
             // 
-            this.NombreClientetxt.Location = new System.Drawing.Point(182, 169);
-            this.NombreClientetxt.Margin = new System.Windows.Forms.Padding(4);
+            this.NombreClientetxt.Location = new System.Drawing.Point(136, 137);
             this.NombreClientetxt.Name = "NombreClientetxt";
             this.NombreClientetxt.ReadOnly = true;
-            this.NombreClientetxt.Size = new System.Drawing.Size(273, 22);
+            this.NombreClientetxt.Size = new System.Drawing.Size(206, 20);
             this.NombreClientetxt.TabIndex = 52;
             // 
             // label13
             // 
             this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(59, 172);
-            this.label13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label13.Location = new System.Drawing.Point(44, 140);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(97, 16);
+            this.label13.Size = new System.Drawing.Size(76, 13);
             this.label13.TabIndex = 51;
             this.label13.Text = "NombreCliente";
             // 
@@ -405,8 +375,9 @@
             this.panel1.Controls.Add(this.button4);
             this.panel1.Controls.Add(this.lblFondoDisponible);
             this.panel1.Location = new System.Drawing.Point(0, 2);
+            this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1069, 80);
+            this.panel1.Size = new System.Drawing.Size(802, 65);
             this.panel1.TabIndex = 53;
             // 
             // panel2
@@ -416,16 +387,17 @@
             this.panel2.Controls.Add(this.button3);
             this.panel2.Controls.Add(this.button2);
             this.panel2.Controls.Add(this.button1);
-            this.panel2.Location = new System.Drawing.Point(0, 505);
+            this.panel2.Location = new System.Drawing.Point(0, 410);
+            this.panel2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1070, 54);
+            this.panel2.Size = new System.Drawing.Size(802, 44);
             this.panel2.TabIndex = 54;
             // 
             // FrmPrestamos
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1067, 554);
+            this.ClientSize = new System.Drawing.Size(802, 457);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.NombreClientetxt);
@@ -453,9 +425,8 @@
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(4);
-            this.MaximumSize = new System.Drawing.Size(1085, 601);
-            this.MinimumSize = new System.Drawing.Size(1085, 601);
+            this.MaximumSize = new System.Drawing.Size(818, 496);
+            this.MinimumSize = new System.Drawing.Size(818, 496);
             this.Name = "FrmPrestamos";
             this.Text = "Prestamo";
             this.Load += new System.EventHandler(this.FrmPrestamos_Load);

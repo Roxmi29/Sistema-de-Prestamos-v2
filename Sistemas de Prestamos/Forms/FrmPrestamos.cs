@@ -355,19 +355,15 @@ namespace Sistemas_de_Prestamos.Forms
 
             if (dataGridView1.CurrentRow != null)
             {
-                textBox1.Text = dataGridView1.CurrentRow.Cells["ClienteID"].Value.ToString();
-                textBox2.Text = dataGridView1.CurrentRow.Cells["Monto"].Value.ToString();
-                numericUpDown1.Value = Convert.ToInt32(dataGridView1.CurrentRow.Cells["PlazoMeses"].Value);
-                textBox5.Text = dataGridView1.CurrentRow.Cells["Estado"].Value.ToString();
-                moratxt.Text = dataGridView1.CurrentRow.Cells["MorasAcumuladas"].Value.ToString();
-
-                // Aquí llenamos el nombre del cliente
-                NombreClientetxt.Text = dataGridView1.CurrentRow.Cells["NombreCliente"].Value.ToString();
-
-                CalcularPrestamo();
+                dataGridView1.Columns.Add("Periodo", "Periodo");
+                dataGridView1.Columns.Add("Cuota", "Cuota");
+                dataGridView1.Columns.Add("Interes", "Interes");
+                dataGridView1.Columns.Add("Capital", "Capital");
+                dataGridView1.Columns.Add("Saldo", "Saldo");
             }
-
         }
+
+        
 
 
         private void label3_Click(object sender, EventArgs e)
@@ -487,6 +483,10 @@ namespace Sistemas_de_Prestamos.Forms
             SesionPrestamo.Estado = textBox5.Text;
         }
 
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 
 }
